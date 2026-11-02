@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-02T02:40:10.153282+00:00",
+  "title": "Design System: Open Algo",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Algorithm green",
+        "tonalRamp": [
+          "oklch(15% 0.03 145)",
+          "oklch(25% 0.03 145)",
+          "oklch(35% 0.03 145)",
+          "oklch(45% 0.03 145)",
+          "oklch(55% 0.03 145)",
+          "oklch(70% 0.03 145)",
+          "oklch(85% 0.03 145)",
+          "oklch(95% 0.03 145)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Near-black canvas",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface charcoal",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Selected charcoal",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover charcoal",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Primary text",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Secondary text",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "subtle": {
+        "role": "neutral",
+        "displayName": "Tertiary text",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Quiet rule",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "inverse": {
+        "role": "neutral",
+        "displayName": "Inverse ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "glass-chrome": {
+        "role": "neutral",
+        "displayName": "Frosted navigation",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "glass-floating": {
+        "role": "neutral",
+        "displayName": "Floating glass",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "glass-control": {
+        "role": "neutral",
+        "displayName": "Translucent control",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "glass-highlight": {
+        "role": "neutral",
+        "displayName": "Fine surface highlight",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "glass-edge": {
+        "role": "neutral",
+        "displayName": "Quiet glass edge",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(55% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page headline",
+        "purpose": "Research and utility page headings."
+      },
+      "video-title": {
+        "displayName": "Video title",
+        "purpose": "Compact two-line video discovery card titles; text-first resource titles use the documented three-line extension."
+      },
+      "resource-title": {
+        "displayName": "Resource title",
+        "purpose": "Three-line source-led card titles."
+      },
+      "text-cover": {
+        "displayName": "Text excerpt cover",
+        "purpose": "Honest preview cover when publisher imagery is unavailable; Georgia serif is an intentional reading extension."
+      },
+      "article-body": {
+        "displayName": "Article prose",
+        "purpose": "Public publisher text in the in-app reader, constrained to 72ch."
+      }
+    },
+    "themes": {
+      "light": {
+        "selector": ":root[data-theme='light']",
+        "cssVariables": {
+          "--bg": "#fafafa",
+          "--surface": "#f0f0f0",
+          "--raised": "#e8e8e8",
+          "--hover": "#dedede",
+          "--text": "#171717",
+          "--muted": "#555",
+          "--subtle": "#666",
+          "--line": "#d7d7d7",
+          "--accent": "#346045",
+          "--inverse": "#fff",
+          "--glass-chrome": "rgb(250 250 250 / 78%)",
+          "--glass-floating": "rgb(255 255 255 / 88%)",
+          "--glass-control": "rgb(255 255 255 / 58%)",
+          "--glass-highlight": "rgb(255 255 255 / 78%)",
+          "--glass-edge": "rgb(0 0 0 / 12%)",
+          "--glass-shadow": "0 16px 40px rgb(30 35 40 / 12%)"
+        }
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu",
+        "value": "var(--glass-shadow), inset 0 1px 0 var(--glass-highlight)",
+        "purpose": "Temporary card menus."
+      },
+      {
+        "name": "side-panel",
+        "value": "-16px 0 48px rgb(0 0 0 / 18%)",
+        "purpose": "Focus-managed detail panels."
+      },
+      {
+        "name": "toast",
+        "value": "0 6px 35px #0007",
+        "purpose": "Transient status feedback."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "background-color 0.15s, color 0.15s",
+        "purpose": "Links and buttons."
+      },
+      {
+        "name": "skeleton-pulse",
+        "value": "pulse 1.5s ease-in-out infinite",
+        "purpose": "Pending catalog cards; disabled under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-max",
+        "value": "700px"
+      },
+      {
+        "name": "tablet-max",
+        "value": "960px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1250px"
+      },
+      {
+        "name": "wide-desktop-min",
+        "value": "1800px"
+      },
+      {
+        "name": "reading-phone-max",
+        "value": "600px"
+      }
+    ],
+    "accessibility": {
+      "focus": "2px solid var(--accent), 4px offset",
+      "reducedMotion": "Animations and transitions disabled for prefers-reduced-motion: reduce.",
+      "reducedTransparency": "For prefers-reduced-transparency: reduce, chrome and floating surfaces use the solid canvas with backdrop filtering disabled."
+    },
+    "brandHeader": {
+      "asset": "frontend/public/brand/open-algo-transparent.png",
+      "authority": "User-supplied Open Algo logo; background removal only.",
+      "composition": "Two cropped SVG image views of the same raster asset, with a 5px gap.",
+      "symbol": {
+        "viewBox": "40 455 315 345",
+        "colors": "Original red and white in both themes.",
+        "width": "47px"
+      },
+      "lettering": {
+        "viewBox": "377 535 850 190",
+        "darkThemeFilter": "invert(1)",
+        "lightThemeFilter": "none",
+        "width": "130px"
+      },
+      "responsive": [
+        {
+          "maxWidth": "960px",
+          "symbolWidth": "37px",
+          "letteringWidth": "103px"
+        },
+        {
+          "maxWidth": "600px",
+          "symbolWidth": "35px",
+          "letteringWidth": "95px"
+        }
+      ],
+      "accessibility": "Home link: Open Algo home. Both artwork views are aria-hidden.",
+      "guardrail": "Preserve original artwork and proportional heights; asset red does not replace the interface accent."
+    },
+    "glass": {
+      "chromeBackdropFilter": "blur(var(--glass-blur)) saturate(135%)",
+      "chromeBlur": "24px",
+      "phoneChromeBlur": "18px",
+      "phoneMaxWidth": "700px",
+      "floatingBackdropFilter": "blur(28px) saturate(140%)",
+      "overlayBackdropFilter": "blur(3px)",
+      "overlayBackground": "rgb(0 0 0 / 38%)",
+      "darkShadow": "0 16px 40px rgb(0 0 0 / 22%)",
+      "controlShadow": "inset 0 1px 0 var(--glass-highlight)",
+      "stickyNavigationTop": {
+        "desktop": "82px",
+        "phone": "128px"
+      },
+      "fallback": "Solid chrome canvas and existing solid floating backgrounds without backdrop-filter support.",
+      "reducedTransparency": "Chrome, dropdowns, panels and toasts use var(--bg) and no backdrop-filter.",
+      "scope": "Browsing chrome and temporary controls only; content cards and reading canvases remain solid."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Compact primary action with keyboard focus and hover state.",
+      "html": "<button class=\"ds-button-primary\">Tune algorithm</button>",
+      "css": ".ds-button-primary{font-family:\"Inter Variable\",Inter,sans-serif;transition:background-color .15s,color .15s;cursor:pointer;background:var(--text,#f3f3f3);color:var(--inverse,#111);border:0;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;min-height:40px;border-radius:6px;font-size:13px;font-weight:550;}.ds-button-primary:hover{background:var(--muted,#aaa);color:var(--inverse,#111);}.ds-button-primary:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-button-primary:disabled{opacity:.4;cursor:not-allowed;}"
+    },
+    {
+      "name": "Outline button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Compact outline action with keyboard focus and hover state.",
+      "html": "<button class=\"ds-button-outline\">Tune algorithm</button>",
+      "css": ".ds-button-outline{font-family:\"Inter Variable\",Inter,sans-serif;transition:background-color .15s,color .15s;cursor:pointer;background:transparent;color:var(--text,#f3f3f3);border:1px solid var(--line,#2c2c2c);display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;min-height:40px;border-radius:6px;font-size:13px;font-weight:550;}.ds-button-outline:hover{background:var(--hover,#292929);color:var(--text,#f3f3f3);}.ds-button-outline:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-button-outline:disabled{opacity:.4;cursor:not-allowed;}"
+    },
+    {
+      "name": "Ghost button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Compact ghost action with keyboard focus and hover state.",
+      "html": "<button class=\"ds-button-ghost\">Tune algorithm</button>",
+      "css": ".ds-button-ghost{font-family:\"Inter Variable\",Inter,sans-serif;transition:background-color .15s,color .15s;cursor:pointer;background:transparent;color:var(--muted,#aaa);border:0;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;min-height:40px;border-radius:6px;font-size:13px;font-weight:550;}.ds-button-ghost:hover{background:var(--hover,#292929);color:var(--text,#f3f3f3);}.ds-button-ghost:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-button-ghost:disabled{opacity:.4;cursor:not-allowed;}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Surface field with quiet border and visible keyboard focus.",
+      "html": "<input class=\"ds-input\" aria-label=\"Collection name\" placeholder=\"New collection\" />",
+      "css": ".ds-input{font-family:\"Inter Variable\",Inter,sans-serif;transition:background-color .15s,color .15s;cursor:pointer;background:var(--surface,#171717);color:var(--text,#f3f3f3);border:1px solid var(--line,#2c2c2c);border-radius:6px;padding:11px 12px;font-size:14px;}.ds-input::placeholder{color:var(--subtle,#8d8d8d);}.ds-input:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}"
+    },
+    {
+      "name": "Topic pill",
+      "kind": "chip",
+      "refersTo": "topic-pill",
+      "description": "Scrollable topic-filter pill, inverting when selected.",
+      "html": "<button class=\"ds-topic\" aria-pressed=\"false\">Computer Science</button>",
+      "css": ".ds-topic{font-family:\"Inter Variable\",Inter,sans-serif;transition:background-color .15s,color .15s;cursor:pointer;background:var(--raised,#222);color:var(--text,#f3f3f3);border:0;border-radius:22px;padding:8px 19px;min-height:35px;font-size:12px;font-weight:550;}.ds-topic:hover{background:var(--hover,#292929);}.ds-topic[aria-pressed=true]{background:var(--text,#f3f3f3);color:var(--inverse,#111);}.ds-topic:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;} .ds-topic:not([aria-pressed=true]){background:var(--glass-control,rgb(255 255 255 / 7%));box-shadow:inset 0 1px 0 var(--glass-highlight,rgb(255 255 255 / 9%));}.ds-topic:not([aria-pressed=true]):hover{background:var(--hover,#292929);}"
+    },
+    {
+      "name": "Navigation item",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Icon and label navigation with a tonal active state.",
+      "html": "<a class=\"ds-nav\" href=\"#\" aria-current=\"page\"><svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"m3 10 9-7 9 7v10H3Z\"/><path d=\"M9 20v-7h6v7\"/></svg><span>Discover</span></a>",
+      "css": ".ds-nav{font-family:\"Inter Variable\",Inter,sans-serif;transition:background-color .15s,color .15s;cursor:pointer;display:flex;align-items:center;gap:15px;padding:9px 15px;min-height:40px;border-radius:7px;font-size:14px;color:var(--text,#f3f3f3);text-decoration:none;}.ds-nav:hover{background:var(--surface,#171717);}.ds-nav[aria-current=page]{background:var(--raised,#222);font-weight:550;}.ds-nav:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}"
+    },
+    {
+      "name": "Video card fallback",
+      "kind": "card",
+      "refersTo": "thumbnail",
+      "description": "Flat card showing the implemented honest fallback, without external or invented imagery.",
+      "html": "<article class=\"ds-card\"><a class=\"ds-thumbnail\" href=\"#\" aria-label=\"Open video\">Thumbnail unavailable</a><h2 class=\"ds-video-title\">Imported video title</h2><p class=\"ds-creator\">Creator \u00b7 Metadata unavailable</p></article>",
+      "css": ".ds-card{font-family:\"Inter Variable\",Inter,sans-serif;max-width:300px;color:var(--text,#f3f3f3);}.ds-thumbnail{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border-radius:8px;background:var(--surface,#171717);color:var(--subtle,#8d8d8d);font-size:11px;text-decoration:none;}.ds-thumbnail:hover{background:var(--hover,#292929);}.ds-thumbnail:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-video-title{font-size:14px;line-height:1.35;font-weight:620;margin:9px 0 0;}.ds-creator{color:var(--muted,#aaa);font-size:12px;line-height:1.4;margin:10px 0 0;}"
+    },
+    {
+      "name": "Resource preview card",
+      "kind": "card",
+      "description": "Source-led article or course card with an honest excerpt cover and expandable preview.",
+      "html": "<article class=\"ds-resource\"><div class=\"ds-resource-type\">Article<span>Source provider</span></div><a class=\"ds-resource-cover\" href=\"#\" aria-label=\"Read article in Open Algo\"><p>A publisher-provided excerpt offers an honest preview.</p><span>Preview article</span></a><h2><a href=\"#\">Imported resource title</a></h2><details class=\"ds-resource-preview\"><summary>Preview article</summary><p>A concise overview supplied by the original source.</p><a href=\"#\">Read in Open Algo</a></details><p class=\"ds-resource-creator\">Creator<br><small>Source \u00b7 Article</small></p></article>",
+      "css": ".ds-resource{font-family:\"Inter Variable\",Inter,sans-serif;color:var(--text,#f3f3f3);background:var(--surface,#171717);border-radius:7px;padding:18px;min-height:260px;max-width:300px;display:flex;flex-direction:column;}.ds-resource-type{display:flex;justify-content:space-between;gap:10px;color:var(--accent,#b8cfb8);font-size:11px;margin-bottom:20px;}.ds-resource-type span{color:var(--subtle,#8d8d8d);font-size:10px;}.ds-resource h2{font-size:17px;line-height:1.45;font-weight:620;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;}.ds-resource a{color:inherit;text-decoration:none;}.ds-resource a:hover{color:var(--muted,#aaa);}.ds-resource a:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-resource-excerpt{font-size:12px;line-height:1.5;color:var(--muted,#aaa);margin:14px 0 20px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;}.ds-resource-creator{margin-top:auto;color:var(--muted,#aaa);font-size:12px;}.ds-resource-creator small{font-size:11px;color:var(--subtle,#8d8d8d);} .ds-resource-cover{display:block;position:relative;aspect-ratio:16/9;margin:-18px -18px 18px;overflow:hidden;border-radius:7px 7px 0 0;background:var(--hover,#292929);padding:18px;}.ds-resource-cover p{font-family:Georgia,serif;font-size:16px;line-height:1.5;color:var(--muted,#aaa);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;}.ds-resource-cover span{position:absolute;bottom:8px;right:8px;padding:5px 8px;background:var(--bg,#0c0c0c);color:var(--text,#f3f3f3);border-radius:4px;font-size:11px;}.ds-resource-preview{margin:14px 0 20px;font-size:12px;color:var(--muted,#aaa);}.ds-resource-preview summary{cursor:pointer;color:var(--text,#f3f3f3);padding:7px 0;}.ds-resource-preview summary:hover{color:var(--muted,#aaa);}.ds-resource-preview summary:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-resource-preview p{margin:10px 0 14px;line-height:1.7;}.ds-resource-preview a{text-decoration:underline;text-underline-offset:3px;}",
+      "refersTo": "resource-card"
+    },
+    {
+      "name": "Content types and source filter",
+      "kind": "nav",
+      "description": "Sticky frosted content navigation with a labeled native source selector.",
+      "html": "<div class=\"ds-content-navigation\"><nav aria-label=\"Content types\"><a href=\"#\">Home</a><a href=\"#\" aria-current=\"page\">Articles</a><a href=\"#\">Courses</a><a href=\"#\">Papers</a><a href=\"#\">Repositories</a></nav><label class=\"ds-source-filter\">Source<select aria-label=\"Filter by source\"><option>All sources</option><option>Substack</option></select></label></div>",
+      "css": ".ds-content-navigation{font-family:\"Inter Variable\",Inter,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line,#2c2c2c);min-height:45px;}.ds-content-navigation nav{display:flex;gap:23px;overflow:auto;}.ds-content-navigation a{font-size:13px;white-space:nowrap;color:var(--muted,#aaa);padding:8px 0 13px;border-bottom:2px solid transparent;text-decoration:none;}.ds-content-navigation a[aria-current=page]{color:var(--text,#f3f3f3);border-color:var(--text,#f3f3f3);}.ds-content-navigation a:hover{color:var(--text,#f3f3f3);}.ds-content-navigation a:focus-visible,.ds-source-filter select:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}.ds-source-filter{display:flex;gap:10px;align-items:center;font-size:11px;color:var(--subtle,#8d8d8d);margin-bottom:8px;}.ds-source-filter select{font-family:inherit;font-size:11px;padding:7px 10px;max-width:180px;background:var(--surface,#171717);color:var(--text,#f3f3f3);border:1px solid var(--line,#2c2c2c);border-radius:6px;}.ds-source-filter select:hover{border-color:var(--muted,#aaa);} .ds-content-navigation{background:var(--bg,#0c0c0c);}@supports(backdrop-filter:blur(1px)){.ds-content-navigation{background:var(--glass-chrome,rgb(15 15 15 / 76%));backdrop-filter:blur(24px) saturate(135%);}}.ds-source-filter select{background:var(--glass-control,rgb(255 255 255 / 7%));border-color:var(--glass-edge,rgb(255 255 255 / 13%));box-shadow:inset 0 1px 0 var(--glass-highlight,rgb(255 255 255 / 9%));}@media(prefers-reduced-transparency:reduce){.ds-content-navigation{background:var(--bg,#0c0c0c);backdrop-filter:none;}}",
+      "refersTo": "glass-navigation"
+    },
+    {
+      "name": "Article reader",
+      "kind": "custom",
+      "description": "Public publisher text with excerpt disclosure and an original-source link.",
+      "html": "<article class=\"ds-reader\" aria-label=\"Article text\"><p class=\"ds-reader-notice\">Public publisher feed \u00b7 The publisher may share an excerpt; subscriber-only text remains on the original site.</p><p>Publisher-provided article text is displayed here as readable paragraphs within Open Algo.</p><a class=\"ds-reader-original\" href=\"#\">Open original article</a></article>",
+      "css": ".ds-reader{font-family:\"Inter Variable\",Inter,sans-serif;max-width:72ch;margin:40px auto 60px;color:var(--text,#f3f3f3);}.ds-reader>p{font-family:Georgia,serif;font-size:20px;line-height:1.85;margin:0 0 1.4em;overflow-wrap:anywhere;}.ds-reader>.ds-reader-notice{font-family:inherit;font-size:12px;line-height:1.7;color:var(--muted,#aaa);padding:18px 0;border-block:1px solid var(--line,#2c2c2c);margin-bottom:30px;}.ds-reader-original{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:inherit;text-decoration:underline;text-underline-offset:4px;}.ds-reader-original:hover{color:var(--muted,#aaa);}.ds-reader-original:focus-visible{outline:2px solid var(--accent,#b8cfb8);outline-offset:4px;}@media(max-width:600px){.ds-reader{margin:25px 0 40px;}.ds-reader>p{font-size:18px;line-height:1.8;}.ds-reader>.ds-reader-notice{font-size:12px;line-height:1.7;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Familiar video discovery, transparent controls",
+    "overview": "Visual authority is the user's dark YouTube-like reference, supplied November 1, 2026: near-black surfaces, fixed navigation, centered search, topic pills, and a compact thumbnail grid. This is a record of the implemented system, preserving that authority without adding a new visual concept.\n\nDiscovery is content-first. Precise research controls and grounded recommendation explanations sit within a familiar browsing shell. The primary surface mode is Operate: changing algorithm controls previews ranking immediately while the authoritative ranking syncs, updating a finite resource grid. Home explicitly recommends videos only. Articles and courses extend the same shell with publisher-image or text-excerpt preview covers; papers and repositories use text-first surfaces. Articles open an in-app reading surface for public publisher text.",
+    "keyCharacteristics": [
+      "Dense, familiar video browsing.",
+      "Solid content surfaces, frosted browsing chrome, and restrained algorithm-state accent.",
+      "Locally packaged Inter Variable and compact metadata.",
+      "Visible focus states and explicit loading, error, and empty states."
+    ],
+    "rules": [
+      {
+        "name": "The Restrained Accent Rule",
+        "body": "Reserve the green accent for meaningful algorithm, selection, focus, and compact resource-type labels; content imagery supplies the visual variety.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Content Rule",
+        "body": "Keep content and reading canvases solid and flat; reserve frosted depth for browsing chrome and temporary controls.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the user's fixed-navigation, centered-search, compact-grid reference.",
+      "**Do** use real source imagery and explicit metadata uncertainty.",
+      "**Do** keep search available across viewport widths.",
+      "**Do** retain keyboard focus, reduced-motion support, and finite-feed states.",
+      "**Do** expose ranking evidence in contextual panels and Algorithm Lab."
+    ],
+    "donts": [
+      "**Don't** introduce ambient gradients, glass content cards, or a marketing hero into discovery.",
+      "**Don't** add fabricated metrics, thumbnails, endorsements, or a demonstration feed.",
+      "**Don't** use decorative accent treatments that compete with content imagery."
+    ]
+  }
+}

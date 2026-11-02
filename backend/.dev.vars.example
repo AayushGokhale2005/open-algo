@@ -1,0 +1,4 @@
+# Run npm run setup to create a random local admin token.
+ADMIN_TOKEN=
+# Optional: richer metadata and durations; never NEXT_PUBLIC_*
+YOUTUBE_API_KEY=

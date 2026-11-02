@@ -1,0 +1,1 @@
+Built-in imagegen; background-extraction. Remove only exterior white background. Preserve the red hexagonal logo, opaque white internal symbols, and exact black Open Algo lettering, spacing and canvas. Clean antialiased edges; transparent alpha background. No recoloring or redesign.

@@ -1,0 +1,47 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "open-algo-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "open-algo",
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "CORS_ORIGIN": "http://localhost:3000",
+    "EMBEDDINGS_ENABLED": "true",
+    "HN_INGEST_ENABLED": "false",
+    "AI_SUMMARIES_ENABLED": "false",
+    "DISCOVERY_ENABLED": "true"
+  },
+  "triggers": {
+    "crons": [
+      "17 */6 * * *"
+    ]
+  },
+  "ratelimits": [
+    {
+      "name": "API_RATE_LIMITER",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      }
+    }
+  ],
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  }
+}

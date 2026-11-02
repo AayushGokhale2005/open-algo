@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.wrangler/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.local
+.dev.vars
+!.env.example
+!.dev.vars.example
+playwright-report/
+test-results/
+.DS_Store
+.impeccable/review/

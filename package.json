@@ -1,0 +1,28 @@
+{
+  "name": "open-algo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,green \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w frontend && npm run build -w backend",
+    "test": "npm run test -w backend",
+    "typecheck": "npm run typecheck --workspaces",
+    "db:migrate": "npm run db:migrate -w backend",
+    "benchmark": "npm run benchmark -w backend",
+    "setup": "node scripts/setup.mjs && npm run db:migrate",
+    "import": "node scripts/import.mjs",
+    "enrich": "node scripts/enrich.mjs",
+    "format": "prettier --write \"backend/{src,tests,scripts}/**/*.ts\" \"frontend/src/**/*.{ts,tsx,css}\"",
+    "format:check": "prettier --check \"backend/{src,tests,scripts}/**/*.ts\" \"frontend/src/**/*.{ts,tsx,css}\"",
+    "smoke": "node scripts/smoke.mjs",
+    "capture": "node scripts/capture.mjs",
+    "smoke:discovery": "node scripts/discovery-smoke.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.9.10"
+  }
+}

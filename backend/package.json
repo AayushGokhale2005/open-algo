@@ -1,0 +1,30 @@
+{
+  "name": "@open-algo/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "types": "wrangler types",
+    "db:migrate": "wrangler d1 migrations apply open-algo --local",
+    "test": "vitest run",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "dev:semantic": "wrangler dev --config wrangler.semantic.jsonc --port 8787"
+  },
+  "dependencies": {
+    "entities": "^9.0.0",
+    "fast-xml-parser": "^5.11.2",
+    "hono": "^4.10.4",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "esbuild": "^0.25.12",
+    "miniflare": "latest",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.5",
+    "wrangler": "latest"
+  }
+}
