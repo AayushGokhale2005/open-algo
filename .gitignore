@@ -13,3 +13,7 @@ playwright-report/
 test-results/
 .DS_Store
 .impeccable/review/
+.vercel
+.env*
+!.env.example
+!.dev.vars.example

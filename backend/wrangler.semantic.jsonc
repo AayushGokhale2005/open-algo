@@ -14,12 +14,12 @@
     {
       "binding": "DB",
       "database_name": "open-algo",
-      "database_id": "00000000-0000-0000-0000-000000000001",
+      "database_id": "04dcec15-a2d4-4084-8919-3f2cebedd043",
       "migrations_dir": "migrations"
     }
   ],
   "vars": {
-    "CORS_ORIGIN": "http://localhost:3000",
+    "CORS_ORIGIN": "https://open-algo.vercel.app",
     "EMBEDDINGS_ENABLED": "true",
     "HN_INGEST_ENABLED": "false",
     "AI_SUMMARIES_ENABLED": "false",
