@@ -436,21 +436,6 @@ function Shell() {
               </nav>
               <div className="feed-filters">
                 <label className="source-filter">
-                  <span>Topic</span>
-                  <select
-                    aria-label="Filter by topic"
-                    value={topic}
-                    onChange={(e) => setTopic(e.target.value)}
-                  >
-                    <option value="All">All topics</option>
-                    {topicNames.map((t) => (
-                      <option value={t} key={t}>
-                        {topicLabels[t] ?? t}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label className="source-filter">
                   <span>Source</span>
                   <select
                     aria-label="Filter by source"
@@ -501,6 +486,18 @@ function Shell() {
                   </>
                 )}
               </div>
+            </div>
+            <div className="topic-strip" aria-label="Filter by topic">
+              {['All', ...topicNames].map((t) => (
+                <button
+                  key={t}
+                  className={`topic-pill ${topic === t ? 'selected' : ''}`}
+                  aria-pressed={topic === t}
+                  onClick={() => setTopic(t)}
+                >
+                  {topicLabels[t] ?? t}
+                </button>
+              ))}
             </div>
             {title && (
               <div className="page-heading">
