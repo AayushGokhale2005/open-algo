@@ -376,6 +376,16 @@ function Shell() {
         </nav>
         <div className="sidebar-topics">
           <h2>Topics</h2>
+          <button
+            className={topic === 'All' ? 'topic-active' : ''}
+            onClick={() => {
+              setTopic('All');
+              router.push('/');
+              setMenu(false);
+            }}
+          >
+            All topics
+          </button>
           {topicNames.slice(0, 7).map((t) => (
             <button
               key={t}
@@ -386,7 +396,7 @@ function Shell() {
                 setMenu(false);
               }}
             >
-              {t === 'Machine Learning' ? 'Artificial Intelligence' : t}
+              {topicLabels[t] ?? t}
             </button>
           ))}
           <Link href="/topics" onClick={navigate}>
@@ -424,39 +434,73 @@ function Shell() {
                   </Link>
                 ))}
               </nav>
-              <label className="source-filter">
-                <span>Source</span>
-                <select
-                  aria-label="Filter by source"
-                  value={sourceProvider}
-                  onChange={(e) => setSourceProvider(e.target.value)}
-                >
-                  <option value="all">All sources</option>
-                  {[
-                    ...new Set(
-                      sourceCatalog.data?.sources
-                        .filter((s) => !kind || s.kind === kind)
-                        .map((s) => s.provider) ?? [],
-                    ),
-                  ].map((provider) => (
-                    <option value={provider} key={provider}>
-                      {sourceNames[provider] ?? provider}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            </div>
-            <div className="topic-strip" aria-label="Filter by topic">
-              {['All', ...topicNames].map((t) => (
-                <button
-                  key={t}
-                  className={`topic-pill ${topic === t ? 'selected' : ''}`}
-                  aria-pressed={topic === t}
-                  onClick={() => setTopic(t)}
-                >
-                  {topicLabels[t] ?? t}
-                </button>
-              ))}
+              <div className="feed-filters">
+                <label className="source-filter">
+                  <span>Topic</span>
+                  <select
+                    aria-label="Filter by topic"
+                    value={topic}
+                    onChange={(e) => setTopic(e.target.value)}
+                  >
+                    <option value="All">All topics</option>
+                    {topicNames.map((t) => (
+                      <option value={t} key={t}>
+                        {topicLabels[t] ?? t}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className="source-filter">
+                  <span>Source</span>
+                  <select
+                    aria-label="Filter by source"
+                    value={sourceProvider}
+                    onChange={(e) => setSourceProvider(e.target.value)}
+                  >
+                    <option value="all">All sources</option>
+                    {[
+                      ...new Set(
+                        sourceCatalog.data?.sources
+                          .filter((s) => !kind || s.kind === kind)
+                          .map((s) => s.provider) ?? [],
+                      ),
+                    ].map((provider) => (
+                      <option value={provider} key={provider}>
+                        {sourceNames[provider] ?? provider}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                {path === '/' && (
+                  <>
+                    <label className="source-filter">
+                      <span>View</span>
+                      <select
+                        aria-label="Discovery view"
+                        value={section}
+                        onChange={(e) => setSection(e.target.value)}
+                      >
+                        {[
+                          'All discoveries',
+                          'Hidden gems',
+                          'Deep dives',
+                          'Something new',
+                          'Community discoveries',
+                        ].map((s) => (
+                          <option value={s} key={s}>
+                            {s}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <button className="algorithm-indicator" onClick={() => setAlgorithm(true)}>
+                      <Activity size={15} />
+                      {preset}
+                      <ChevronDown size={13} />
+                    </button>
+                  </>
+                )}
+              </div>
             </div>
             {title && (
               <div className="page-heading">
@@ -534,32 +578,6 @@ function Shell() {
                     Create
                   </Button>
                 </form>
-              </div>
-            )}
-            {path === '/' && (
-              <div className="feed-toolbar">
-                <div className="feed-tabs">
-                  {[
-                    'All discoveries',
-                    'Hidden gems',
-                    'Deep dives',
-                    'Something new',
-                    'Community discoveries',
-                  ].map((s) => (
-                    <button
-                      key={s}
-                      className={section === s ? 'selected' : ''}
-                      onClick={() => setSection(s)}
-                    >
-                      {s}
-                    </button>
-                  ))}
-                </div>
-                <button className="algorithm-indicator" onClick={() => setAlgorithm(true)}>
-                  <Activity size={15} />
-                  {preset}
-                  <ChevronDown size={13} />
-                </button>
               </div>
             )}
             <div className="ranking-status" role="status" aria-live="polite">
